@@ -506,151 +506,398 @@ button{
    FULL SCREEN MOBILE FIX
 ========================= */
 
-@media (max-width:768px){
+/* ======================
+GLOBAL
+====================== */
 
-/* خلي كل السيكشنات تملى الشاشة */
-section{
-width:100%;
-padding-left:14px;
-padding-right:14px;
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Segoe UI",sans-serif;
 }
 
-/* HERO SECTION يملى الشاشة */
-.hero-section{
-min-height:100vh;
-height:100vh;
+body{
+background:#f4f6f8;
+color:#111;
+overflow-x:hidden;
+}
+
+/* ======================
+NAVBAR
+====================== */
+
+.site-header{
+position:sticky;
+top:0;
+z-index:1000;
+background:#0b1220;
+box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+.custom-navbar{
+padding:14px 0;
+}
+
+.brand{
 display:flex;
 align-items:center;
-justify-content:center;
-padding-top:90px;
-padding-bottom:40px;
+gap:10px;
+text-decoration:none;
+}
+
+.logo-img{
+width:50px;
+height:50px;
+border-radius:50%;
+}
+
+.brand-title{
+font-size:1.2rem;
+font-weight:700;
+color:white;
+}
+
+.brand-title span{
+color:#f59e0b;
+}
+
+.brand-text small{
+font-size:0.7rem;
+color:#bbb;
+}
+
+/* ======================
+HERO
+====================== */
+
+.hero-section{
+min-height:85vh;
+display:flex;
+align-items:center;
+background:
+linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url('img22.jpeg');
+background-size:cover;
 background-position:center;
+padding-top:120px;
+padding-bottom:60px;
+color:white;
 }
 
-/* المحتوى يبقى في نص الشاشة */
 .hero-content{
-max-width:100%;
-width:100%;
+max-width:600px;
 }
 
-/* تكبير العنوان */
-.hero-content h1{
-font-size:2.2rem;
-line-height:1.2;
+.hero-badge{
+background:#f59e0b;
+padding:6px 12px;
+border-radius:20px;
+font-size:0.8rem;
+display:inline-block;
 margin-bottom:14px;
 }
 
-/* تكبير النص */
+.hero-content h1{
+font-size:2.6rem;
+margin-bottom:12px;
+font-weight:700;
+}
+
 .hero-content p{
 font-size:1rem;
-line-height:1.8;
+line-height:1.7;
 margin-bottom:20px;
 }
 
-/* الازرار تبقى كبيرة */
 .hero-actions{
 display:flex;
-flex-direction:column;
 gap:12px;
+flex-wrap:wrap;
 }
 
 .hero-btn{
-width:100%;
-text-align:center;
-font-size:1rem;
-padding:14px;
+padding:12px 20px;
+border-radius:25px;
+text-decoration:none;
+font-weight:600;
 }
 
-/* =========================
-   INFO BOX
-========================= */
+.primary-btn{
+background:#f59e0b;
+color:#111;
+}
 
-.mini-info .row{
-row-gap:14px;
+.secondary-btn{
+border:1px solid white;
+color:white;
+}
+
+/* ======================
+INFO BOXES
+====================== */
+
+.mini-info{
+padding:40px 0;
 }
 
 .info-box{
-width:100%;
-padding:20px;
-border-radius:18px;
+background:white;
+border-radius:20px;
+padding:22px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+height:100%;
 }
 
 .info-box h3{
 font-size:1.1rem;
+margin-bottom:8px;
 }
 
 .info-box p{
-font-size:0.95rem;
+font-size:0.9rem;
+line-height:1.6;
+color:#555;
 }
 
-/* =========================
-   PRODUCTS SECTION
-========================= */
+/* ======================
+PRODUCT SECTION
+====================== */
 
 .products-section{
-padding-top:50px;
-padding-bottom:40px;
+padding:60px 0;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:30px;
+}
+
+.section-title span{
+color:#f59e0b;
+font-weight:600;
+font-size:0.9rem;
 }
 
 .section-title h2{
-font-size:2.1rem;
+font-size:2.4rem;
+margin-top:8px;
+margin-bottom:6px;
 }
 
 .section-title p{
+color:#777;
 font-size:0.95rem;
 }
 
-/* المنتج ياخد الشاشة كاملة */
-.col-6{
-width:100%;
-}
+/* ======================
+PRODUCT CARD
+====================== */
 
-/* تكبير الكارت */
 .product-card{
+background:white;
 border-radius:20px;
-width:100%;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+display:flex;
+flex-direction:column;
+height:100%;
+transition:0.3s;
 }
 
-/* تكبير الصورة */
+.product-card:hover{
+transform:translateY(-5px);
+}
+
+.product-image-wrap{
+background:#f9fafb;
+padding:14px;
+}
+
 .product-img{
-height:230px;
+width:100%;
+height:180px;
 object-fit:contain;
+background:white;
+border-radius:15px;
+padding:8px;
 }
 
-/* تكبير العنوان */
+.product-body{
+padding:16px;
+display:flex;
+flex-direction:column;
+}
+
+.product-category{
+background:#fff4d6;
+color:#d97706;
+font-size:0.7rem;
+padding:5px 8px;
+border-radius:10px;
+display:inline-block;
+margin-bottom:8px;
+}
+
 .product-title{
-font-size:1.05rem;
-}
-
-/* السعر */
-.product-price{
-font-size:1.1rem;
-}
-
-/* الازرار */
-.btn-buy,
-.btn-details{
 font-size:0.95rem;
-padding:13px;
+font-weight:600;
+margin-bottom:6px;
 }
 
-/* =========================
-   FOOTER
-========================= */
+.product-price{
+color:#16a34a;
+font-weight:700;
+margin-bottom:12px;
+}
+
+.product-actions{
+display:flex;
+flex-direction:column;
+gap:8px;
+margin-top:auto;
+}
+
+.btn-buy{
+background:#f59e0b;
+border:none;
+padding:10px;
+border-radius:10px;
+font-weight:600;
+}
+
+.btn-details{
+background:#0b1220;
+color:white;
+border:none;
+padding:10px;
+border-radius:10px;
+}
+
+/* ======================
+FOOTER
+====================== */
 
 .site-footer{
-padding:40px 16px;
+background:#0b1220;
+color:white;
+text-align:center;
+padding:40px 20px;
+margin-top:40px;
+}
+
+.social-links{
+display:flex;
+justify-content:center;
+gap:10px;
+margin-top:10px;
 }
 
 .social-links a{
-width:100%;
+background:#f59e0b;
+color:black;
+padding:8px 14px;
+border-radius:20px;
+text-decoration:none;
+font-size:0.85rem;
+}
+
+/* ======================
+WHATSAPP FLOAT
+====================== */
+
+.floating-whatsapp{
+position:fixed;
+right:16px;
+bottom:16px;
+width:55px;
+height:55px;
+background:#25D366;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-weight:bold;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+z-index:1000;
+}
+
+/* ======================
+MOBILE
+====================== */
+
+@media(max-width:768px){
+
+.hero-section{
+min-height:75vh;
+padding-top:110px;
+}
+
+.hero-content h1{
+font-size:2rem;
+}
+
+.hero-content p{
+font-size:0.95rem;
+}
+
+.hero-actions{
+flex-direction:row;
+}
+
+.hero-btn{
+flex:1;
 text-align:center;
 }
 
-/* واتساب */
-.floating-whatsapp{
-width:56px;
-height:56px;
+/* المنتجات اتنين في الصف */
+
+.col-6{
+width:50%;
+}
+
+.product-img{
+height:140px;
+}
+
+.product-title{
+font-size:0.85rem;
+}
+
+.product-price{
+font-size:0.9rem;
+}
+
+.btn-buy,
+.btn-details{
+font-size:0.85rem;
+padding:9px;
 }
 
 }
+
+/* موبايلات صغيرة */
+
+@media(max-width:480px){
+
+.hero-content h1{
+font-size:1.8rem;
+}
+
+.product-img{
+height:120px;
+}
+
+.product-title{
+font-size:0.8rem;
+}
+
+.btn-buy,
+.btn-details{
+font-size:0.8rem;
+padding:8px;
+}
+
+}
+
